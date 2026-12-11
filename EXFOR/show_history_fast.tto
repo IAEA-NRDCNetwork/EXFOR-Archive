@@ -3,43 +3,43 @@
 #        |  v.zerkin@gmail.com, ver.2024-05-27  |
 #        +--------------------------------------+
 #
-#Script:./show_history_fast.sh 2026-12-08,01:19:58 on zerkin-VirtualBox/Linux
-#Step-1: 2026-12-08,01:19:58 get full log. Wait...
-#Step-1: 2026-12-08,01:20:00 get full log. Finished. Time:2.sec
-#Step-2: 2026-12-08,01:20:00 process full log. Wait...
-	10000) EXFOR/1/108/10862.x4 t:1.sec
-	20000) EXFOR/4/412/41240.x4 t:2.sec
-	30000) EXFOR/3/300/30020.x4 t:2.sec
-	40000) EXFOR/1/137/13715.x4 t:3.sec
-#Step-2: 2026-12-08,01:20:04 process full log. Finished. #Updates:48916. Time:4.sec
-#Step-3: 2026-12-08,01:20:04 output history. Wait...
-	1000) EXFOR/1/110/11000.x4 0.sec 0:0
-	2000) EXFOR/1/120/12000.x4 0.sec 0:0
+#Script:./show_history_fast.sh 2026-12-11,23:25:20 on zerkin-VirtualBox/Linux
+#Step-1: 2026-12-11,23:25:20 get full log. Wait...
+#Step-1: 2026-12-11,23:25:22 get full log. Finished. Time:2.sec
+#Step-2: 2026-12-11,23:25:22 process full log. Wait...
+	10000) EXFOR/4/410/41060.x4 t:1.sec
+	20000) EXFOR/F/F11/F1187.x4 t:2.sec
+	30000) EXFOR/E/E13/E1375.x4 t:2.sec
+	40000) EXFOR/C/C01/C0189.x4 t:3.sec
+#Step-2: 2026-12-11,23:25:25 process full log. Finished. #Updates:48955. Time:3.sec
+#Step-3: 2026-12-11,23:25:25 output history. Wait...
+	1000) EXFOR/1/110/11000.x4 1.sec 0:1
+	2000) EXFOR/1/120/12000.x4 1.sec 0:1
 	3000) EXFOR/1/130/13000.x4 1.sec 0:1
 	4000) EXFOR/1/140/14000.x4 1.sec 0:1
 	5000) EXFOR/2/202/20239.x4 1.sec 0:1
 	6000) EXFOR/2/212/21241.x4 1.sec 0:1
-	7000) EXFOR/2/222/22256.x4 1.sec 0:1
+	7000) EXFOR/2/222/22256.x4 2.sec 0:2
 	8000) EXFOR/2/232/23263.x4 2.sec 0:2
-	9000) EXFOR/3/305/30529.x4 2.sec 0:2
-	10000) EXFOR/3/322/32247.x4 2.sec 0:2
-	11000) EXFOR/4/404/40419.x4 3.sec 0:3
-	12000) EXFOR/4/414/41421.x4 3.sec 0:3
-	13000) EXFOR/A/A06/A0631.x4 3.sec 0:3
-	14000) EXFOR/C/C00/C0096.x4 4.sec 0:4
-	15000) EXFOR/C/C10/C1096.x4 4.sec 0:4
-	16000) EXFOR/C/C21/C2124.x4 4.sec 0:4
-	17000) EXFOR/D/D00/D0084.x4 4.sec 0:4
-	18000) EXFOR/D/D10/D1084.x4 4.sec 0:4
-	19000) EXFOR/D/D63/D6350.x4 5.sec 0:5
-	20000) EXFOR/E/E19/E1999.x4 5.sec 0:5
-	21000) EXFOR/F/F03/F0349.x4 5.sec 0:5
-	22000) EXFOR/F/F13/F1386.x4 5.sec 0:5
-	23000) EXFOR/M/M01/M0127.x4 6.sec 0:6
-	24000) EXFOR/O/O00/O0066.x4 6.sec 0:6
-	25000) EXFOR/O/O10/O1092.x4 6.sec 0:6
-	26000) EXFOR/O/O21/O2164.x4 6.sec 0:6
-	27000) EXFOR/T/T01/T0157.x4 6.sec 0:6
-#Step-3: 2026-12-08,01:20:10 output history. Finished. #Entries:27179. Time:6.sec
-#Script:./show_history_fast.sh 2026-12-08,01:20:10 finished.
-#Elapsed time: 0:0:12
+	9000) EXFOR/3/305/30522.x4 2.sec 0:2
+	10000) EXFOR/3/322/32240.x4 3.sec 0:3
+	11000) EXFOR/4/404/40412.x4 3.sec 0:3
+	12000) EXFOR/4/414/41414.x4 3.sec 0:3
+	13000) EXFOR/A/A06/A0624.x4 3.sec 0:3
+	14000) EXFOR/C/C00/C0089.x4 3.sec 0:3
+	15000) EXFOR/C/C10/C1089.x4 4.sec 0:4
+	16000) EXFOR/C/C21/C2116.x4 4.sec 0:4
+	17000) EXFOR/D/D00/D0077.x4 4.sec 0:4
+	18000) EXFOR/D/D10/D1077.x4 4.sec 0:4
+	19000) EXFOR/D/D63/D6343.x4 4.sec 0:4
+	20000) EXFOR/E/E19/E1992.x4 5.sec 0:5
+	21000) EXFOR/F/F03/F0342.x4 5.sec 0:5
+	22000) EXFOR/F/F13/F1379.x4 5.sec 0:5
+	23000) EXFOR/M/M01/M0120.x4 5.sec 0:5
+	24000) EXFOR/O/O00/O0059.x4 5.sec 0:5
+	25000) EXFOR/O/O10/O1085.x4 6.sec 0:6
+	26000) EXFOR/O/O21/O2157.x4 6.sec 0:6
+	27000) EXFOR/T/T01/T0131.x4 6.sec 0:6
+#Step-3: 2026-12-11,23:25:31 output history. Finished. #Entries:27204. Time:6.sec
+#Script:./show_history_fast.sh 2026-12-11,23:25:31 finished.
+#Elapsed time: 0:0:11
